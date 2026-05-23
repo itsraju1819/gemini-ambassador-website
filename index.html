@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta property="og:title" content="Raju Kumar | Google Gemini Student Ambassador">
+    <meta property="og:description" content="Join the Gemini community and AI innovation journey.">
+    <meta property="og:image" content="https://yourwebsite.com/raju.jpg">
+    <meta property="og:type" content="website">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Google Gemini Student Ambassador Website by Raju Kumar">
+    <title>Raju Kumar | Google Gemini Student Ambassador</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        gemini: {
+                            blue: '#4285F4',
+                            purple: '#A142F4',
+                            dark: '#0B0F19',
+                            card: 'rgba(255, 255, 255, 0.03)',
+                            border: 'rgba(255, 255, 255, 0.08)'
+                        }
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { 'background-size': '200% 200%', 'background-position': 'left center' },
+                            '50%': { 'background-size': '200% 200%', 'background-position': 'right center' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0B0F19;
+            color: #ffffff;
+            background-image:
+                radial-gradient(circle at 15% 50%, rgba(66, 133, 244, 0.15), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(161, 66, 244, 0.15), transparent 25%);
+            background-attachment: fixed;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #4285F4, #A142F4, #FF6D00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 200%;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-gemini-purple selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-card border-b-0 border-gemini-border">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-display font-bold text-xl tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-sparkles text-gemini-blue"></i>
+                Raju Kumar
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#events" class="hover:text-white transition-colors">Game Nights</a>
+                <a href="#gemini-demo" class="hover:text-white transition-colors">Experience Gemini</a>
+                <a href="#journey" class="hover:text-white transition-colors">Journey</a>
+            </div>
+            <a href="#apply"
+                class="bg-white text-black px-5 py-2 rounded-full font-semibold text-sm hover:bg-gray-200 transition-all transform hover:scale-105">
+                Apply Now
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card text-xs font-medium text-gemini-blue mb-6 border border-gemini-blue/30">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Google Student Ambassador 2026
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-display font-bold leading-tight mb-6">
+                    Build the Future with <br>
+                    <span class="text-gradient animate-gradient">Google Gemini</span>
+                </h1>
+                <p class="text-lg text-gray-400 mb-8 max-w-xl font-light leading-relaxed">
+                    I'm Raju Kumar, representing the Gemini ecosystem on campus. Join me to explore hyper-realistic AI
+                    tools, build creative projects, and elevate your tech career.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#apply"
+                        class="bg-gradient-to-r from-gemini-blue to-gemini-purple text-white px-8 py-4 rounded-full font-semibold hover:shadow-lg hover:shadow-gemini-purple/25 transition-all">
+                        Join the Program
+                    </a>
+                    <a href="#events"
+                        class="glass-card px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-all flex items-center gap-2">
+                        View Events <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="relative z-10 animate-float hidden lg:block">
+                <div class="relative w-[400px] h-[500px] mx-auto rounded-3xl overflow-hidden glass-card p-2">
+                    <img src="./images/raju.jpg" alt="Raju Kumar"
+                        class="w-full h-full object-cover rounded-2xl grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="absolute bottom-6 left-6 right-6 glass-card p-4 rounded-xl">
+                        <p class="font-display font-bold text-lg">Raju Kumar</p>
+                        <p class="text-sm text-gray-400">B.Tech CSE (AI/ML) at Accurate Institute</p>
+                    </div>
+                </div>
+                <div
+                    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-gemini-blue/20 to-gemini-purple/20 blur-3xl -z-10 rounded-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-black/50 border-y border-gemini-border px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-display font-bold mb-4">Why Join the Community?</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">As your Student Ambassador, my goal is to bridge the gap
+                    between complex AI technologies and practical, everyday student innovation.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass-card p-8 rounded-2xl hover:border-gemini-blue/50 transition-colors group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gemini-blue/10 flex items-center justify-center text-gemini-blue text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Hands-On Workshops</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Learn to integrate AI APIs, master prompt
+                        engineering, and utilize tools like NotebookLM and Nano Banana for your personal projects.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:border-gemini-purple/50 transition-colors group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gemini-purple/10 flex items-center justify-center text-gemini-purple text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Exclusive Competitions</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Participate in monthly Pitch Nights and hackathons.
+                        Compete nationally to win premium Google merchandise, including Pixel phones.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:border-orange-500/50 transition-colors group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center text-orange-500 text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Career Development</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Build a portfolio of AI-driven projects, optimize
+                        your resume with Gemini, and network with a community of forward-thinking tech creators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-24 px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-display font-bold mb-2">Pitch Night Edition</h2>
+                    <h3 class="text-2xl text-gradient font-bold mb-6">Career Glow-Up Night</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Join our monthly product-led fun nights. You have one hour and one prompt. The goal? Pitch
+                        yourself as a product to the room. Here is how you compete to win the national prize.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center font-bold text-gemini-blue shrink-0">
+                                1</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Generate the Copy</h4>
+                                <p class="text-sm text-gray-400 mt-1">Open Gemini Chat. Ask it to write your product
+                                    packaging copy based on your CV and skills. Think: product name, tagline, and 3
+                                    feature bullets.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center font-bold text-gemini-purple shrink-0">
+                                2</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Bring it to Life</h4>
+                                <p class="text-sm text-gray-400 mt-1">Feed that copy into Nano Banana as a prompt to
+                                    generate hyper-realistic packaging visuals for "Brand You".</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center font-bold text-orange-500 shrink-0">
+                                3</div>
+                            <div>
+                                <h4 class="font-bold text-lg">The 60-Second Pitch</h4>
+                                <p class="text-sm text-gray-400 mt-1">Present your packaging to the room. What's the
+                                    product, who's it for, and why should anyone pick it off the shelf? The room votes:
+                                    Buy It or Leave It.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <br>
+                <!-- ========================================== -->
+                <!-- Social Media Journey Section Starts Here   -->
+                <!-- ========================================== -->
+                <section id="journey"
+                    class="py-24 px-6 relative border-t border-gemini-border bg-black/50 overflow-hidden">
+                    <div class="max-w-7xl mx-auto">
+                        <div class="text-center mb-16">
+                            <div
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card text-xs font-medium text-gemini-purple mb-4 border border-gemini-purple/30">
+                                <i class="fa-solid fa-timeline"></i> Ambassador Journey
+                            </div>
+                            <h2 class="text-3xl lg:text-4xl font-display font-bold mb-4">Community Updates</h2>
+                            <p class="text-gray-400 max-w-2xl mx-auto">Follow my monthly progress, events, and insights
+                                as I explore the Gemini ecosystem with our campus community.</p>
+                        </div>
+
+                        <!-- Timeline Container -->
+                        <div class="space-y-16">
+
+                            <!-- Month 1 -->
+                            <div class="relative border-l-2 border-gemini-blue/30 pl-8 md:pl-12 ml-4 md:ml-6 group">
+                                <!-- Timeline Dot -->
+                                <div
+                                    class="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-gemini-blue shadow-[0_0_15px_rgba(66,133,244,0.6)] group-hover:scale-125 transition-transform duration-300">
+                                </div>
+
+                                <h3 class="text-2xl font-display font-bold mb-6 flex flex-wrap items-center gap-3">
+                                    Month 1: Kickoff & First Impressions
+                                    <!-- // You can update the month label here -->
+                                    <span
+                                        class="text-sm font-normal text-gemini-blue px-3 py-1 rounded-full bg-gemini-blue/10">May
+                                        2026</span>
+                                </h3>
+
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <!-- Instagram Card -->
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-pink-500/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-pink-500"><i
+                                                class="fa-brands fa-instagram"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-instagram"></i>
+                                            </div>
+                                            <!-- // Add Month 1 Instagram caption here -->
+                                            <h4 class="font-bold text-lg mb-2">My First Gemini Fun Night! 🚀</h4>
+                                            <p class="text-sm text-gray-400 mb-6">See how our campus reacted to
+                                                generating hyper-realistic packaging with Nano Banana and Gemini.</p>
+                                        </div>
+                                        <!-- // Add Month 1 Instagram reel link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-pink-400 font-semibold hover:text-pink-300 transition-colors mt-auto w-fit">
+                                            Watch Reel <i class="fa-solid fa-play text-xs"></i>
+                                        </a>
+                                    </div>
+
+                                    <!-- LinkedIn Card -->
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-[#0A66C2]/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-[#0A66C2]"><i
+                                                class="fa-brands fa-linkedin"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-[#0A66C2] flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-linkedin-in"></i>
+                                            </div>
+                                            <!-- // Add Month 1 LinkedIn caption here -->
+                                            <h4 class="font-bold text-lg mb-2">Monthly Highlights: May Update</h4>
+                                            <p class="text-sm text-gray-400 mb-6">A deep dive into the challenges I
+                                                overcame this month and the amazing projects our community kicked off.
+                                            </p>
+                                        </div>
+                                        <!-- // Add Month 1 LinkedIn post link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-[#0A66C2] font-semibold hover:text-blue-400 transition-colors mt-auto w-fit">
+                                            Read Post <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Month 2 -->
+                            <div class="relative border-l-2 border-gemini-purple/30 pl-8 md:pl-12 ml-4 md:ml-6 group">
+                                <div
+                                    class="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-gemini-purple shadow-[0_0_15px_rgba(161,66,244,0.6)] group-hover:scale-125 transition-transform duration-300">
+                                </div>
+
+                                <h3 class="text-2xl font-display font-bold mb-6 flex flex-wrap items-center gap-3">
+                                    Month 2: Scaling the Impact
+                                    <!-- // You can update the month label here -->
+                                    <span
+                                        class="text-sm font-normal text-gemini-purple px-3 py-1 rounded-full bg-gemini-purple/10">June
+                                        2026</span>
+                                </h3>
+
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-pink-500/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-pink-500"><i
+                                                class="fa-brands fa-instagram"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-instagram"></i>
+                                            </div>
+                                            <!-- // Add Month 2 Instagram caption here -->
+                                            <h4 class="font-bold text-lg mb-2">Month 2 Reel Coming Soon</h4>
+                                            <p class="text-sm text-gray-400 mb-6">Stay tuned for this month's
+                                                product-led feature spotlight.</p>
+                                        </div>
+                                        <!-- // Add Month 2 Instagram reel link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-pink-400 font-semibold hover:text-pink-300 transition-colors mt-auto w-fit">
+                                            Watch Reel <i class="fa-solid fa-play text-xs"></i>
+                                        </a>
+                                    </div>
+
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-[#0A66C2]/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-[#0A66C2]"><i
+                                                class="fa-brands fa-linkedin"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-[#0A66C2] flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-linkedin-in"></i>
+                                            </div>
+                                            <!-- // Add Month 2 LinkedIn caption here -->
+                                            <h4 class="font-bold text-lg mb-2">Month 2 Insights Coming Soon</h4>
+                                            <p class="text-sm text-gray-400 mb-6">Updates on campus interviews and
+                                                community growth will be posted here.</p>
+                                        </div>
+                                        <!-- // Add Month 2 LinkedIn post link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-[#0A66C2] font-semibold hover:text-blue-400 transition-colors mt-auto w-fit">
+                                            Read Post <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Month 3 -->
+                            <div class="relative border-l-2 border-orange-500/30 pl-8 md:pl-12 ml-4 md:ml-6 group">
+                                <div
+                                    class="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-orange-500 shadow-[0_0_15px_rgba(249,115,22,0.6)] group-hover:scale-125 transition-transform duration-300">
+                                </div>
+
+                                <h3 class="text-2xl font-display font-bold mb-6 flex flex-wrap items-center gap-3">
+                                    Month 3: Capstone Highlights
+                                    <!-- // You can update the month label here -->
+                                    <span
+                                        class="text-sm font-normal text-orange-500 px-3 py-1 rounded-full bg-orange-500/10">July
+                                        2026</span>
+                                </h3>
+
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-pink-500/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-pink-500"><i
+                                                class="fa-brands fa-instagram"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-instagram"></i>
+                                            </div>
+                                            <!-- // Add Month 3 Instagram caption here -->
+                                            <h4 class="font-bold text-lg mb-2">Month 3 Reel Coming Soon</h4>
+                                            <p class="text-sm text-gray-400 mb-6">Closing out the quarter with a massive
+                                                creative showcase.</p>
+                                        </div>
+                                        <!-- // Add Month 3 Instagram reel link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-pink-400 font-semibold hover:text-pink-300 transition-colors mt-auto w-fit">
+                                            Watch Reel <i class="fa-solid fa-play text-xs"></i>
+                                        </a>
+                                    </div>
+
+                                    <div
+                                        class="glass-card p-6 rounded-2xl hover:border-[#0A66C2]/50 transition-all hover:-translate-y-1 flex flex-col justify-between h-full relative overflow-hidden">
+                                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl text-[#0A66C2]"><i
+                                                class="fa-brands fa-linkedin"></i></div>
+                                        <div class="relative z-10">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-[#0A66C2] flex items-center justify-center text-white mb-4">
+                                                <i class="fa-brands fa-linkedin-in"></i>
+                                            </div>
+                                            <!-- // Add Month 3 LinkedIn caption here -->
+                                            <h4 class="font-bold text-lg mb-2">Month 3 Insights Coming Soon</h4>
+                                            <p class="text-sm text-gray-400 mb-6">Final thoughts, metrics, and community
+                                                wins from the past 90 days.</p>
+                                        </div>
+                                        <!-- // Add Month 3 LinkedIn post link here -->
+                                        <a href="#" target="_blank" rel="noopener noreferrer"
+                                            class="relative z-10 inline-flex items-center gap-2 text-[#0A66C2] font-semibold hover:text-blue-400 transition-colors mt-auto w-fit">
+                                            Read Post <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Bottom decorative fade/button -->
+                        <div class="mt-16 text-center">
+                            <button
+                                class="glass-card px-8 py-3 rounded-full text-sm font-semibold hover:bg-white/5 transition-all inline-flex items-center gap-2 text-gray-400">
+                                <i class="fa-solid fa-arrow-down animate-bounce"></i> More updates unlocking soon
+                            </button>
+                        </div>
+                    </div>
+                </section>
+                <!-- ========================================== -->
+                <!-- Social Media Journey Section Ends Here     -->
+                <!-- ========================================== -->
+                <br>
+
+
+                <div class="glass-card p-8 rounded-3xl relative">
+                    <div class="absolute -top-6 -right-6 text-6xl text-white/5"><i class="fa-solid fa-quote-right"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold mb-6 border-b border-white/10 pb-4">Win Conditions &
+                        Perks</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-400 mt-1"></i>
+                            <span class="text-gray-300"><strong>Valid Entry:</strong> Google Meet attendance (Cameras
+                                ON) + Submit Gemini Chat Link + Visual Artefact.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-award text-yellow-400 mt-1"></i>
+                            <span class="text-gray-300"><strong>Certification:</strong> Official Google Certificate of
+                                Participation (Pitch Night Edition) for top entries.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-mobile-screen-button text-gemini-blue mt-1"></i>
+                            <span class="text-gray-300"><strong>Grand Prize:</strong> The nominated national best entry
+                                wins a Google Pixel Phone!</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gemini-demo" class="py-24 bg-black/50 border-t border-gemini-border px-6">
+        <div class="max-w-4xl mx-auto text-center mb-12">
+            <h2 class="text-3xl lg:text-4xl font-display font-bold mb-4">Experience Gemini AI</h2>
+            <p class="text-lg text-gemini-purple font-medium mb-4">Test the power of Google Gemini instantly.</p>
+            <p class="text-gray-400 max-w-2xl mx-auto">Ask questions, explore ideas, and continue your AI journey using
+                the official Gemini platform.</p>
+        </div>
+
+        <div class="max-w-2xl mx-auto glass-card p-8 md:p-12 rounded-3xl text-center relative overflow-hidden">
+            <div
+                class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-1/2 bg-gradient-to-b from-gemini-blue/10 to-transparent -z-10 blur-2xl">
+            </div>
+
+            <div class="relative z-10">
+                <div
+                    class="w-16 h-16 rounded-full bg-gradient-to-r from-gemini-blue to-gemini-purple flex items-center justify-center mx-auto mb-6 shadow-[0_0_30px_rgba(161,66,244,0.3)]">
+                    <i class="fa-solid fa-sparkles text-white text-2xl"></i>
+                </div>
+
+                <p class="text-sm text-gray-400 italic mb-8 border-b border-white/10 pb-6">"This demo lets you continue
+                    your conversation in Google Gemini."</p>
+
+                <div class="relative max-w-lg mx-auto mb-8 group">
+                    <div
+                        class="absolute -inset-0.5 bg-gradient-to-r from-gemini-blue to-gemini-purple rounded-full blur opacity-30 group-hover:opacity-50 transition duration-500">
+                    </div>
+                    <input type="text" placeholder="What do you want to build today?"
+                        class="relative w-full bg-black/50 border border-white/10 rounded-full py-4 px-6 text-white placeholder-gray-500 focus:outline-none cursor-text text-center backdrop-blur-sm"
+                        disabled>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer"
+                        class="w-full sm:w-auto bg-gradient-to-r from-gemini-blue to-gemini-purple text-white px-8 py-3.5 rounded-full font-semibold hover:shadow-lg hover:shadow-gemini-purple/25 transition-all flex items-center justify-center gap-2 transform hover:-translate-y-0.5">
+                        Try Gemini Now <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                    </a>
+                    <a href="#events"
+                        class="w-full sm:w-auto glass-card text-white px-8 py-3.5 rounded-full font-semibold hover:bg-white/10 transition-all flex items-center justify-center">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="apply" class="py-24 px-6 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-gemini-blue/10 -z-10"></div>
+        <div
+            class="max-w-4xl mx-auto text-center glass-card p-12 lg:p-20 rounded-3xl border border-gemini-blue/20 relative overflow-hidden">
+            <h2 class="text-4xl lg:text-5xl font-display font-bold mb-6 text-white">Ready to join the revolution?</h2>
+            <p class="text-xl text-gray-300 mb-10 font-light">Spaces for Pitch Night and upcoming campus workshops are
+                strictly limited. Register today to secure your spot.</p>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScRrg_EDCXxEwR7NyjxtEKS-JEb2acFMFDEiyc8NDjH-T-Nvw/viewform?usp=publish-editor"
+                target="_blank" rel="noopener noreferrer"
+                class="relative z-10 inline-block bg-white text-black px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-200 hover:scale-105 transition-all shadow-[0_0_40px_rgba(255,255,255,0.3)]">
+                Register for Next Event
+            </a>
+        </div>
+    </section>
+
+    <footer class="border-t border-gemini-border bg-[#05070A] pt-16 pb-8 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <div class="font-display font-bold text-xl tracking-tight flex items-center gap-2 mb-2">
+                    <i class="fa-solid fa-sparkles text-gemini-purple"></i>
+                    Raju Kumar
+                </div>
+                <p class="text-sm text-gray-500">Google Gemini Student Ambassador • Accurate Institute of Management &
+                    Technology</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://www.linkedin.com/in/itsraju1819/" target="_blank" rel="noopener noreferrer"
+                    class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-white/10 transition-colors text-gray-400 hover:text-white"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/its.raju1819/" target="_blank" rel="noopener noreferrer"
+                    class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-white/10 transition-colors text-gray-400 hover:text-white"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="mailto:raju.kumar.singh.1819.s@gmail.com"
+                    class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-white/10 transition-colors text-gray-400 hover:text-white"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/5 text-center text-xs text-gray-600">
+            <p>Not an official Google corporate site. Created by a Student Ambassador for educational and community
+                purposes.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
